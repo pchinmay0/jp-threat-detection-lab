@@ -1,4 +1,4 @@
-# 🛡️ SOC L1 Threat Detection & Incident Triage Lab
+# 🛡️ JP Threat Detection Lab
 
 End-to-end Security Operations Center (SOC) Level 1 portfolio project demonstrating telemetry ingestion, detection engineering, attack simulation, alert triage, and incident escalation.
 
